@@ -1,0 +1,261 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2591EDBB41E522822E5473B6 /* TarjimLiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCD248B6D3533DA6DB258086 /* TarjimLiApp.swift */; };
+		AB532C8C17C85A8638B97E88 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8BCC218519B6167FE31846A /* KeychainService.swift */; };
+		257FEC097B45A96901CB493B /* BiometricAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF5C44E5F56D330A32FB6F8B /* BiometricAuthService.swift */; };
+		621025E76F17923270EAC86B /* PSNAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 758D161C5F694AC90082FBBD /* PSNAuthService.swift */; };
+		8AB64490BBEBC2675AD116B6 /* PS5ProtocolEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D979FE13456740C277C4B9E /* PS5ProtocolEngine.swift */; };
+		9C88AC2C282D7F3B48A897A4 /* VideoStreamRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E54FF0AA563213F3F5E0851 /* VideoStreamRenderer.swift */; };
+		E014E9880F19C15398C35866 /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDBFE6509F269B67A9B1FCD3 /* OCRService.swift */; };
+		1D5090A5C6A8662FFF755CE0 /* TranslationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B94331CDF6037CCF51C2DBD /* TranslationEngine.swift */; };
+		3755E7899440EEC327F83AC4 /* GlossaryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DB7A90F154748B8CFF856D2 /* GlossaryManager.swift */; };
+		FB100B5EDB20746EE0A6671F /* SubtitleTemplateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13E06F0C66332430B888CF4F /* SubtitleTemplateManager.swift */; };
+		1B00ABD288C0BD47B96BE354 /* ModelDownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBCD9D737EEBFA9159014443 /* ModelDownloadManager.swift */; };
+		5BC7223BC9A86DCE1B7F5D24 /* StreamDisplayModesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 857579FDCFF65EE9EC35DE27 /* StreamDisplayModesView.swift */; };
+		D16B7ADD1CBC7B6096A9CB64 /* TemplateEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DED84827BA7D7353E0F7DB40 /* TemplateEditorView.swift */; };
+		7FB5E631EF7D87AB274B7C0B /* GlossaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64CEA8916F2336BFFF12211E /* GlossaryView.swift */; };
+		1CC370092281E9FDA8470BD8 /* TranslationSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FF0DB8BD88E71BDF4D73417 /* TranslationSettingsView.swift */; };
+		01291DB11DEA57D58E875DAD /* GeneralSettingsAndAboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4961D469E4BE86DCA33FDA2 /* GeneralSettingsAndAboutView.swift */; };
+		FE6E1E901548182903938031 /* HomeDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 481F0DC434CF5EAA20906602 /* HomeDashboardView.swift */; };
+		04D05179593C6203FD5E3D50 /* Shaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = 362FED7738355C1F9E17DBE4 /* Shaders.metal */; };
+		1C6C359B138D7ACBA65B0859 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA4AABDC493882A422FB7A97 /* Assets.xcassets */; };
+		AE8D29BC4C3E82139343ED71 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1FB43BFED5426DCF3BF6E610 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		DCD248B6D3533DA6DB258086 /* TarjimLiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TarjimLiApp.swift"; path = "App/TarjimLiApp.swift"; sourceTree = "<group>"; };
+		A8BCC218519B6167FE31846A /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "KeychainService.swift"; path = "App/Core/KeychainService.swift"; sourceTree = "<group>"; };
+		EF5C44E5F56D330A32FB6F8B /* BiometricAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BiometricAuthService.swift"; path = "App/Core/BiometricAuthService.swift"; sourceTree = "<group>"; };
+		758D161C5F694AC90082FBBD /* PSNAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PSNAuthService.swift"; path = "App/RemotePlay/PSNAuthService.swift"; sourceTree = "<group>"; };
+		8D979FE13456740C277C4B9E /* PS5ProtocolEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PS5ProtocolEngine.swift"; path = "App/RemotePlay/PS5ProtocolEngine.swift"; sourceTree = "<group>"; };
+		4E54FF0AA563213F3F5E0851 /* VideoStreamRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "VideoStreamRenderer.swift"; path = "App/RemotePlay/VideoStreamRenderer.swift"; sourceTree = "<group>"; };
+		CDBFE6509F269B67A9B1FCD3 /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "OCRService.swift"; path = "App/OCR/OCRService.swift"; sourceTree = "<group>"; };
+		2B94331CDF6037CCF51C2DBD /* TranslationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TranslationEngine.swift"; path = "App/Translation/TranslationEngine.swift"; sourceTree = "<group>"; };
+		7DB7A90F154748B8CFF856D2 /* GlossaryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GlossaryManager.swift"; path = "App/Glossary/GlossaryManager.swift"; sourceTree = "<group>"; };
+		13E06F0C66332430B888CF4F /* SubtitleTemplateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SubtitleTemplateManager.swift"; path = "App/Templates/SubtitleTemplateManager.swift"; sourceTree = "<group>"; };
+		BBCD9D737EEBFA9159014443 /* ModelDownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ModelDownloadManager.swift"; path = "App/Models/ModelDownloadManager.swift"; sourceTree = "<group>"; };
+		857579FDCFF65EE9EC35DE27 /* StreamDisplayModesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StreamDisplayModesView.swift"; path = "App/Views/StreamDisplayModesView.swift"; sourceTree = "<group>"; };
+		DED84827BA7D7353E0F7DB40 /* TemplateEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TemplateEditorView.swift"; path = "App/Views/TemplateEditorView.swift"; sourceTree = "<group>"; };
+		64CEA8916F2336BFFF12211E /* GlossaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GlossaryView.swift"; path = "App/Views/GlossaryView.swift"; sourceTree = "<group>"; };
+		0FF0DB8BD88E71BDF4D73417 /* TranslationSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TranslationSettingsView.swift"; path = "App/Views/TranslationSettingsView.swift"; sourceTree = "<group>"; };
+		F4961D469E4BE86DCA33FDA2 /* GeneralSettingsAndAboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GeneralSettingsAndAboutView.swift"; path = "App/Views/GeneralSettingsAndAboutView.swift"; sourceTree = "<group>"; };
+		481F0DC434CF5EAA20906602 /* HomeDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HomeDashboardView.swift"; path = "App/Views/HomeDashboardView.swift"; sourceTree = "<group>"; };
+		362FED7738355C1F9E17DBE4 /* Shaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; name = "Shaders.metal"; path = "App/Shaders.metal"; sourceTree = "<group>"; };
+		FA4AABDC493882A422FB7A97 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "App/Assets.xcassets"; sourceTree = "<group>"; };
+		1FB43BFED5426DCF3BF6E610 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = "PrivacyInfo.xcprivacy"; path = "App/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		00D32224064FBA82AE517FC9 /* TarjimLi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TarjimLi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7B8633C7EB6F5CB13673C25D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6CFC827E67DCAE34C72B9CED = {
+			isa = PBXGroup;
+			children = (
+				DCD248B6D3533DA6DB258086 /* TarjimLiApp.swift */,
+				A8BCC218519B6167FE31846A /* KeychainService.swift */,
+				EF5C44E5F56D330A32FB6F8B /* BiometricAuthService.swift */,
+				758D161C5F694AC90082FBBD /* PSNAuthService.swift */,
+				8D979FE13456740C277C4B9E /* PS5ProtocolEngine.swift */,
+				4E54FF0AA563213F3F5E0851 /* VideoStreamRenderer.swift */,
+				CDBFE6509F269B67A9B1FCD3 /* OCRService.swift */,
+				2B94331CDF6037CCF51C2DBD /* TranslationEngine.swift */,
+				7DB7A90F154748B8CFF856D2 /* GlossaryManager.swift */,
+				13E06F0C66332430B888CF4F /* SubtitleTemplateManager.swift */,
+				BBCD9D737EEBFA9159014443 /* ModelDownloadManager.swift */,
+				857579FDCFF65EE9EC35DE27 /* StreamDisplayModesView.swift */,
+				DED84827BA7D7353E0F7DB40 /* TemplateEditorView.swift */,
+				64CEA8916F2336BFFF12211E /* GlossaryView.swift */,
+				0FF0DB8BD88E71BDF4D73417 /* TranslationSettingsView.swift */,
+				F4961D469E4BE86DCA33FDA2 /* GeneralSettingsAndAboutView.swift */,
+				481F0DC434CF5EAA20906602 /* HomeDashboardView.swift */,
+				362FED7738355C1F9E17DBE4 /* Shaders.metal */,
+				FA4AABDC493882A422FB7A97 /* Assets.xcassets */,
+				1FB43BFED5426DCF3BF6E610 /* PrivacyInfo.xcprivacy */,
+				00D32224064FBA82AE517FC9 /* TarjimLi.app */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		23EA41E20190CE25ACDD5F2C /* TarjimLi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CCBFB2F7B133DA12073314B0 /* Build configuration list for PBXNativeTarget "TarjimLi" */;
+			buildPhases = (
+				E4F78730D65EE9F55E2BAC2F /* Sources */,
+				7B8633C7EB6F5CB13673C25D /* Frameworks */,
+				C52ABA055DA4D0050382EB56 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TarjimLi;
+			productName = TarjimLi;
+			productReference = 00D32224064FBA82AE517FC9 /* TarjimLi.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46D22156CA54102D1A5402BA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = B21C1D195CCB6F2828E1C10C /* Build configuration list for PBXProject "TarjimLi" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ar;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ar,
+				Base,
+			);
+			mainGroup = 6CFC827E67DCAE34C72B9CED;
+			productRefGroup = 6CFC827E67DCAE34C72B9CED;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				23EA41E20190CE25ACDD5F2C /* TarjimLi */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C52ABA055DA4D0050382EB56 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C6C359B138D7ACBA65B0859 /* Assets.xcassets in Resources */,
+				AE8D29BC4C3E82139343ED71 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E4F78730D65EE9F55E2BAC2F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2591EDBB41E522822E5473B6 /* TarjimLiApp.swift in Sources */,
+				AB532C8C17C85A8638B97E88 /* KeychainService.swift in Sources */,
+				257FEC097B45A96901CB493B /* BiometricAuthService.swift in Sources */,
+				621025E76F17923270EAC86B /* PSNAuthService.swift in Sources */,
+				8AB64490BBEBC2675AD116B6 /* PS5ProtocolEngine.swift in Sources */,
+				9C88AC2C282D7F3B48A897A4 /* VideoStreamRenderer.swift in Sources */,
+				E014E9880F19C15398C35866 /* OCRService.swift in Sources */,
+				1D5090A5C6A8662FFF755CE0 /* TranslationEngine.swift in Sources */,
+				3755E7899440EEC327F83AC4 /* GlossaryManager.swift in Sources */,
+				FB100B5EDB20746EE0A6671F /* SubtitleTemplateManager.swift in Sources */,
+				1B00ABD288C0BD47B96BE354 /* ModelDownloadManager.swift in Sources */,
+				5BC7223BC9A86DCE1B7F5D24 /* StreamDisplayModesView.swift in Sources */,
+				D16B7ADD1CBC7B6096A9CB64 /* TemplateEditorView.swift in Sources */,
+				7FB5E631EF7D87AB274B7C0B /* GlossaryView.swift in Sources */,
+				1CC370092281E9FDA8470BD8 /* TranslationSettingsView.swift in Sources */,
+				01291DB11DEA57D58E875DAD /* GeneralSettingsAndAboutView.swift in Sources */,
+				FE6E1E901548182903938031 /* HomeDashboardView.swift in Sources */,
+				04D05179593C6203FD5E3D50 /* Shaders.metal in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5E8ACABCCBE1DB5D311988C9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		F84FD35CA8548076F2B51EDF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		96F032C02E8A3FC1B0365FA6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fahad.tarjimli;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5BDD486E465E20A146951F86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fahad.tarjimli;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B21C1D195CCB6F2828E1C10C /* Build configuration list for PBXProject "TarjimLi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E8ACABCCBE1DB5D311988C9 /* Debug */,
+				F84FD35CA8548076F2B51EDF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CCBFB2F7B133DA12073314B0 /* Build configuration list for PBXNativeTarget "TarjimLi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				96F032C02E8A3FC1B0365FA6 /* Debug */,
+				5BDD486E465E20A146951F86 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46D22156CA54102D1A5402BA /* Project object */;
+}

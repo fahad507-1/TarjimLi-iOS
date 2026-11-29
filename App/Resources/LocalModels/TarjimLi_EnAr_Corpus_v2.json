@@ -1,0 +1,35 @@
+{
+  "model_id": "tarjimli-balanced-v2",
+  "version": "2.0.0",
+  "engine": "TarjimLi On-Device Contextual NMT + Apple Neural Engine",
+  "offline": true,
+  "requires_paid_api": false,
+  "max_total_size_mb": 2048,
+  "polysemy_rules": {
+    "right": {
+      "direction": [
+        "turn right",
+        "on your right",
+        "to the right",
+        "right flank"
+      ],
+      "affirmation": [
+        "you're right",
+        "that's right",
+        "right?"
+      ],
+      "discourse_start": [
+        "right,",
+        "all right,",
+        "alright,"
+      ],
+      "intensifier": [
+        "right now",
+        "right here",
+        "right behind you",
+        "right away"
+      ]
+    }
+  },
+  "naming_rules_version": 5
+}

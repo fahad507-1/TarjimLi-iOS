@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Signing.xcconfig
+// إعدادات التوقيع ومعرف الحزمة لتطبيق «ترجم لي» (TARJIM LI)
+
+TARJIMLI_BUNDLE_ID = com.fahad.tarjimli
+DEVELOPMENT_TEAM = 
+
+#include? "Local.xcconfig"
